@@ -16,4 +16,9 @@ irc.psych0tik.net port 6697 ssl only
 * skype: richohealey
 * irc: **warl0ck** or **richo**
 
+### H3x
 
+* hbh: thk-h3x
+* github: [H33x](https://github.com/H33x)
+* email: [sir.h3x@gmail.com](mailto:sir.h3x@gmail.com)
+* irc: H3x
