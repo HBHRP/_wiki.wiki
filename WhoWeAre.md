@@ -40,3 +40,11 @@ irc.psych0tik.net port 6697 ssl only
 * facebook: Ross Marks
 * IRC: [NM]
 * email: nanoymaster@gmail.com
+
+### SySTeM
+
+* HBH: SySTeM
+* GitHub: SySTeM-
+* Facebook: /charlie.elites0ft
+* IRC: SySTeM/system_meltdown
+* Email: admin@elites0ft.com
