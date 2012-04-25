@@ -32,3 +32,9 @@ irc.psych0tik.net port 6697 ssl only
 * AIM: AldarHawkHB
 * GoogleTalk: ewestlake@ymail.com
 * MSN: erik_westlake@hotmail.com or ewestlake@ymail.com
+
+### NanoyMaster
+
+* hbh: nanoymaster
+* github: NanoyMaster
+* email: nanoymaster@gmail.com
