@@ -38,4 +38,5 @@ irc.psych0tik.net port 6697 ssl only
 * hbh: nanoymaster
 * github: NanoyMaster
 * facebook: Ross Marks
+* IRC: [NM]
 * email: nanoymaster@gmail.com
