@@ -22,3 +22,13 @@ irc.psych0tik.net port 6697 ssl only
 * github: [H33x](https://github.com/H33x)
 * email: [sir.h3x@gmail.com](mailto:sir.h3x@gmail.com)
 * irc: H3x
+
+### AldarHawk
+
+* hbh: AldarHawk
+* github: AldarHawk
+* email: ewestlake@ymail.com
+* skype: Falrish
+* AIM: AldarHawkHB
+* GoogleTalk: ewestlake@ymail.com
+* MSN: erik_westlake@hotmail.com or ewestlake@ymail.com
