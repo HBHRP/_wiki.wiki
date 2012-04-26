@@ -44,6 +44,7 @@ permanent storage
 
 
 
-
-
+#### Responses
+are we supposed to put our thoughts here? if so: (otherwise delete this)
+* NanoyMaster - I'm preferable to MySQL, yes I do realise the benefits to others, but it is already known, both for current devs and new people that are likley to join and well just easier. 
 
