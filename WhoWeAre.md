@@ -48,3 +48,12 @@ irc.psych0tik.net port 6697 ssl only
 * Facebook: /charlie.elites0ft
 * IRC: SySTeM/system_meltdown
 * Email: admin@elites0ft.com
+
+### Geo
+
+* HBH: thk-geo
+* GitHub: avlidienbrunn
+* Facebook: /mathen
+* IRC: Geo
+* Skype: thk-geo
+* Mail: (?:avlidienbrunn|sir\.g3o)@gmail\.com
