@@ -1,0 +1,49 @@
+## Abstract
+
+This app will obviously need a datastore. I'd sooner gauge out my own eyes than
+using my-fucking-sql on another project, but with that said, add pros and cons
+as you see fit. I'm divvying this into two seperate tables for ephemeral and
+permanent storage
+
+## Ephemeral
+
+### MySQL
+
+#### Pros
+
+* Shallow learning curve for new devs
+* Well supported by the community
+* Easy to set up replication (in the short term, at least in the number of
+  mirrors we're likely to see)
+
+#### Cons
+
+* Is only a true RDBMS with 3rd party addons
+* Only recently managed ACID compliance (?!)
+* Serious performance issues
+* Limited stored procedures support
+* Search is only possible via 3rd parties (Sphinx)
+* Indexes are shallow and stupid
+
+### PostgreSQL
+
+#### Pros
+
+* Stupid fast
+* Easy to extend at the database level
+* Massive stored procedure support (pl/python, pl/sql)
+* Smart query planner
+* Great debugger
+
+#### Cons
+
+* Steeper learning curve
+* Tuning isn't trivial
+* Replication is still sketchy (This may be out of date, I seem to remember TL
+  making big strides before 9.1)
+
+
+
+
+
+
