@@ -31,7 +31,7 @@ permanent storage
 
 * Stupid fast
 * Easy to extend at the database level
-* Massive stored procedure support (pl/python, pl/sql)
+* Massive stored procedure support (pl/python, pl/sql, pl/PHP, pl/Ruby)
 * Smart query planner
 * Great debugger
 
