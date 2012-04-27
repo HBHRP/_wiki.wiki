@@ -66,3 +66,11 @@ irc.psych0tik.net port 6697 ssl only
 * IRC: root_op
 * Skype: jonuttz
 * Mail: root_op@okuejina.net
+
+### What_A_Legend
+
+* hbh: What_A_Legend
+* github: WhatALegend
+* email: shears.wayne@gmail.com
+* GoogleTalk: shears.wayne@gmail.com
+* MSN: what_a_l3g3nd@hotmail.com
