@@ -57,3 +57,12 @@ irc.psych0tik.net port 6697 ssl only
 * IRC: Geo
 * Skype: thk-geo
 * Mail: (?:avlidienbrunn|sir\.g3o)@gmail\.com
+
+### root_op
+
+* HBH: root_op
+* GitHub: rootop
+* Facebook: /jonuttz
+* IRC: root_op
+* Skype: jonuttz
+* Mail: root_op@okuejina.net
