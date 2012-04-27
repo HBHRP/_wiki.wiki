@@ -42,6 +42,11 @@ permanent storage
 * Replication is still sketchy (This may be out of date, I seem to remember TL
   making big strides before 9.1)
 
+#### Responses
+are we supposed to put our thoughts here? if so: (otherwise delete this)
+* NanoyMaster - I'm preferable to MySQL, yes I do realise the benefits to others, but it is already known, both for current devs and new people that are likley to join and well just easier. 
+
+
 ## Ephemeral
 
 ### Redis
@@ -55,6 +60,8 @@ permanent storage
 
 * Reasonbly high overhead
 * Can be a pain to debug
+* (redis is a ruby thing which means marshalling jobs in such a way that ruby can parse them)
+
 
 ### memcached
 
@@ -66,7 +73,4 @@ permanent storage
 
 * Has no abstraction (Can also be viewed as a plus if we want to do something cool)
 
-#### Responses
-are we supposed to put our thoughts here? if so: (otherwise delete this)
-* NanoyMaster - I'm preferable to MySQL, yes I do realise the benefits to others, but it is already known, both for current devs and new people that are likley to join and well just easier. 
 
