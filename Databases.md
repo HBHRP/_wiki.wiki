@@ -5,7 +5,7 @@ using my-fucking-sql on another project, but with that said, add pros and cons
 as you see fit. I'm divvying this into two seperate tables for ephemeral and
 permanent storage
 
-## Ephemeral
+## Permanent
 
 ### MySQL
 
@@ -42,7 +42,29 @@ permanent storage
 * Replication is still sketchy (This may be out of date, I seem to remember TL
   making big strides before 9.1)
 
+## Ephemeral
 
+### Redis
+
+#### Pros
+
+* Internal locking mechanisms are fantastic and eliminate a lot of common coder errors
+* Resque is a really mature project for building worker queues
+
+#### Cons
+
+* Reasonbly high overhead
+* Can be a pain to debug
+
+### memcached
+
+#### Pros
+
+* Stupid fast
+
+#### Cons
+
+* Has no abstraction (Can also be viewed as a plus if we want to do something cool)
 
 #### Responses
 are we supposed to put our thoughts here? if so: (otherwise delete this)
