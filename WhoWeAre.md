@@ -74,3 +74,10 @@ irc.psych0tik.net port 6697 ssl only
 * email: shears.wayne@gmail.com
 * GoogleTalk: shears.wayne@gmail.com
 * MSN: what_a_l3g3nd@hotmail.com
+
+### Futility
+
+* hbh: Futility
+* github: [Futility-](https://github.com/Futility-)
+* email: [Futility91@gmail.com](mailto:Futility91@gmail.com)
+* irc: **Futility**
