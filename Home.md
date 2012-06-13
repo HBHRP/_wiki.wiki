@@ -13,3 +13,5 @@ Your commits should represent your changes only. Alternatley, if you're properly
 ### Keep your content in blocks
 
 Own your content. If you are writing a giant thought piece, keep it all in one block (or better still, all in one page and then just link to it from the main discussion page). Again, merge conflicts are not your friend.
+=======
+Welcome to the _wiki wiki!
