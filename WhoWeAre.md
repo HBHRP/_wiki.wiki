@@ -53,10 +53,8 @@ irc.psych0tik.net port 6697 ssl only
 
 * HBH: thk-geo
 * GitHub: avlidienbrunn
-* Facebook: /mathen
 * IRC: Geo
 * Skype: thk-geo
-* Mail: (?:avlidienbrunn|sir\.g3o)@gmail\.com
 
 ### root_op
 
