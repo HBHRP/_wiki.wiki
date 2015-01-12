@@ -79,3 +79,10 @@ irc.psych0tik.net port 6697 ssl only
 * github: [Futility-](https://github.com/Futility-)
 * email: [Futility91@gmail.com](mailto:Futility91@gmail.com)
 * irc: **Futility**
+
+### Lemur
+
+* hbh: Lemur
+* GithubL [baweaver](https://www.github.com/baweaver)
+* email: keystonelemur@gmail.com
+* irc: baweaver || lemur
