@@ -49,13 +49,6 @@ irc.psych0tik.net port 6697 ssl only
 * IRC: SySTeM/system_meltdown
 * Email: admin@elites0ft.com
 
-### Geo
-
-* HBH: thk-geo
-* GitHub: avlidienbrunn
-* IRC: Geo
-* Skype: thk-geo
-
 ### root_op
 
 * HBH: root_op
